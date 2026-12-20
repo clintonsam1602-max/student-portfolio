@@ -1,0 +1,5 @@
+
+User-agent: *
+Allow: /
+
+Sitemap: https://clintonsam1602-max.github.io/student-portfolio/sitemap.xml
